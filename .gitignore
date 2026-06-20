@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+/tmp/sarvam_input.wav
+/tmp/sarvam_output.wav
+
+# Internal planning docs
+PRD.md
+PRD-template.md
+PLAN.md
+PLAN-template.md
+REVIEWER.md
+CLAUDE.md
+.claude/
